@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { Menu } from "lucide-react";
 import Sidebar from "./components/Sidebar";
+import PrototypeNotice from "./components/PrototypeNotice";
 import AddExpense from "./pages/AddExpense";
 import Dashboard from "./pages/Dashboard";
 
@@ -60,6 +61,7 @@ export default function App() {
           </Routes>
         </div>
       </main>
+      <PrototypeNotice />
     </div>
   );
 }
